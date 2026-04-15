@@ -1,0 +1,46 @@
+﻿[
+  {
+    "name": "牛里脊",
+    "calories_per_100g": 107,
+    "protein_per_100g": 22.0,
+    "fat_per_100g": 2.0,
+    "carbs_per_100g": 0.0,
+    "allergens": ["牛肉"],
+    "suitable_for": ["增肌", "力量训练恢复"],
+    "pet_safe_level": "中等风险",
+    "pet_notes": "犬猫可用，但属于常见致敏原。换季期或有皮肤病史的宠物（如老龄犬）应严格避开，防止引发红疹瘙痒。"
+  },
+  {
+    "name": "去皮鸭胸肉",
+    "calories_per_100g": 133,
+    "protein_per_100g": 18.0,
+    "fat_per_100g": 5.0,
+    "carbs_per_100g": 0.0,
+    "allergens": [],
+    "suitable_for": ["减脂", "低敏饮食", "清热降火"],
+    "pet_safe_level": "极度安全",
+    "pet_notes": "极佳的低敏新型蛋白源，性凉，非常适合换季皮肤敏感、容易有泪痕的高龄犬及猫咪食用。"
+  },
+  {
+    "name": "三文鱼(生鲜)",
+    "calories_per_100g": 208,
+    "protein_per_100g": 20.0,
+    "fat_per_100g": 13.0,
+    "carbs_per_100g": 0.0,
+    "allergens": ["鱼类", "海鲜"],
+    "suitable_for": ["关节保护", "心血管健康"],
+    "pet_safe_level": "需熟食",
+    "pet_notes": "富含 Omega-3，对老龄犬关节和毛发极好。但生食可能含有寄生虫，猫狗食用必须彻底煮熟，且注意海鲜过敏史。"
+  },
+  {
+    "name": "藜麦",
+    "calories_per_100g": 368,
+    "protein_per_100g": 14.1,
+    "fat_per_100g": 6.1,
+    "carbs_per_100g": 64.2,
+    "allergens": [],
+    "suitable_for": ["低GI饮食", "持续供能"],
+    "pet_safe_level": "安全",
+    "pet_notes": "猫狗均可适量食用，需彻底煮软，有助于老龄犬肠胃蠕动。"
+  }
+]

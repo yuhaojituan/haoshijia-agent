@@ -2,7 +2,7 @@
 
 
 class Settings(BaseSettings):
-    database_url: str = "postgresql://postgres:postgres@localhost:5432/haoshijia"
+    database_url: str = "postgresql+psycopg2://postgres:postgres@localhost:15432/haoshijia"
 
 
 settings = Settings()
